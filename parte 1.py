@@ -71,8 +71,7 @@ ax.set_yticks([])
 ax.plot(PONTO_INICIAL[1], PONTO_INICIAL[0], 'go', markersize=10, label='Início') # (coluna, linha)
 ax.plot(PONTO_FINAL[1], PONTO_FINAL[0], 'ro', markersize=10, label='Fim')       # (coluna, linha)
 
-# ### MUDANÇA ### Adiciona coordenadas de forma direta e mais simples
-# Os textos agora correspondem aos dados reais dos pontos
+
 ax.text(PONTO_INICIAL[1] - 20, PONTO_INICIAL[0], "(0,0)", fontsize=10, color='green', ha='right', va='center')
 ax.text(PONTO_FINAL[1] + 20, PONTO_FINAL[0], "(999,999)", fontsize=10, color='red', ha='left', va='center')
 
